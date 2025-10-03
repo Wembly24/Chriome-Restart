@@ -1,2 +1,2 @@
-# Chriome-Restart
+# Chrome-Restart
 My first repository trial.❤❤❤🙌🙌
